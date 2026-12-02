@@ -1,3 +1,5 @@
+<img src="https://dzxp.me/logo-512.png" width="96" height="96" alt="电子小铺 Logo">
+
 # 电子小铺 · Dianzi Xiaopu
 
 **[dzxp.me](https://dzxp.me)** — 数字商品 24 小时自动发货平台｜Automated digital goods delivery platform
